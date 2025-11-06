@@ -1,0 +1,5 @@
+.DS_Store
+skyrail/.next/
+skyrail/node_modules/
+node_modules/
+*.log

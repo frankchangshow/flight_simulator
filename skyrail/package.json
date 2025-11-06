@@ -1,0 +1,31 @@
+{
+  "name": "skyrail",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "^14.2.5",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "@react-three/fiber": "^8.15.12",
+    "@react-three/drei": "^9.97.0",
+    "three": "^0.160.0",
+    "postprocessing": "^6.35.4",
+    "zustand": "^4.5.2",
+    "howler": "^2.2.4",
+    "maath": "^0.10.7"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@types/react": "^18.2.14",
+    "@types/node": "^20.11.28",
+    "eslint": "^8.57.0",
+    "eslint-config-next": "^14.2.5"
+  }
+}

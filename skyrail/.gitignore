@@ -1,0 +1,11 @@
+# Next.js
+.next/
+out/
+node_modules/
+.env*
+*.log
+
+# Editor
+.DS_Store
+.vscode/
+*.swp

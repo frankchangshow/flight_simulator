@@ -1,0 +1,12 @@
+[
+  { "time": 2.0,  "type": "formation", "pattern": "v",    "count": 5, "speed": 5 },
+  { "time": 5.0,  "type": "turret",    "pos": [-1.2, 0.5],            "shoot": "slow" },
+  { "time": 8.0,  "type": "formation", "pattern": "line", "count": 6, "speed": 6 },
+  { "time": 11.0, "type": "turret",    "pos": [1.0, 0.2],             "shoot": "medium" },
+  { "time": 14.0, "type": "formation", "pattern": "v",    "count": 7, "speed": 5.5 },
+  { "time": 17.0, "type": "formation", "pattern": "line", "count": 8, "speed": 6.5 },
+  { "time": 20.0, "type": "turret",    "pos": [-0.8, 0.4],            "shoot": "medium" },
+  { "time": 23.0, "type": "formation", "pattern": "v",    "count": 6, "speed": 6 },
+  { "time": 26.0, "type": "formation", "pattern": "line", "count": 9, "speed": 7 },
+  { "time": 29.0, "type": "turret",    "pos": [0.0, 0.3],             "shoot": "slow" }
+]

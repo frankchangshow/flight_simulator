@@ -1,0 +1,10 @@
+[
+  {"id":"firerate1","type":"firerate","+":0.15,"cost":100},
+  {"id":"multishot1","type":"multishot","+":1,"cost":150},
+  {"id":"charge1","type":"charge","enabled":true,"cost":200},
+  {"id":"lockon1","type":"lockon","enabled":true,"cost":250},
+  {"id":"shield1","type":"shield","+":1,"cost":150},
+  {"id":"boost1","type":"boost","+":{"duration":0.3,"cooldown":-0.5},"cost":200},
+  {"id":"barrel1","type":"barrel","+":{"cooldown":-1.0},"cost":150},
+  {"id":"magnet1","type":"magnet","+":1.0,"cost":120}
+]

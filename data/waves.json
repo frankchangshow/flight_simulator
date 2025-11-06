@@ -1,0 +1,5 @@
+[
+  {"time":2.0,"type":"formation","pattern":"v","count":5,"speed":12},
+  {"time":6.0,"type":"turret","pos":[1.2,0.3],"shoot":"slow"},
+  {"time":10.0,"type":"formation","pattern":"line","count":6,"speed":14}
+]
